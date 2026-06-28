@@ -1,0 +1,8 @@
+trigger:  none
+
+pool:  selfpool
+
+steps:  
+- scripts:  echo "my first azure devops project...!!!"
+  displayName: 'Run a one-line script'
+
